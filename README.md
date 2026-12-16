@@ -59,7 +59,7 @@ The project implements a smaller-scale network simulation to demonstrate wired a
 
 ## Verification and Evidence
 
-The topology diagram above documents the simulated network design. The validation scenarios include router, server, printer, and wireless connectivity tests. The public repository currently contains the topology image and project documentation; the Packet Tracer simulation file and detailed test outputs are not included. Independent reproduction of the simulation and its test results therefore requires additional project files.
+The topology diagram above documents the simulated network design. The validation scenarios include router, server, printer, and wireless connectivity tests. The public repository includes the topology image, project documentation, and the [Cisco Packet Tracer simulation file](cisco%20project%20%281%29.pkt). Open the simulation in Cisco Packet Tracer to inspect its configuration and repeat the connectivity tests. Separate test-output screenshots are not currently included.
 
 ## Learning Outcomes
 
