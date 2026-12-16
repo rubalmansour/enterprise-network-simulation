@@ -6,6 +6,12 @@ An academic networking project developed using Cisco Packet Tracer for a hypothe
 
 The project implements a smaller-scale network simulation to demonstrate wired and wireless connectivity, IP addressing, and shared network services.
 
+## Project Objectives
+
+- Model a network infrastructure for a hypothetical software company.
+- Demonstrate centralized IP address assignment and shared network services.
+- Explore wired and wireless connectivity in a simulated environment.
+
 ## Network Topology
 
 ![Network Topology](network-topology.png)
@@ -51,6 +57,10 @@ The project implements a smaller-scale network simulation to demonstrate wired a
 - Printer connectivity testing
 - Wireless connectivity testing
 
+## Verification and Evidence
+
+The topology diagram above documents the simulated network design. The validation scenarios include router, server, printer, and wireless connectivity tests. The public repository currently contains the topology image and project documentation; the Packet Tracer simulation file and detailed test outputs are not included. Independent reproduction of the simulation and its test results therefore requires additional project files.
+
 ## Learning Outcomes
 
 - Network infrastructure design
@@ -65,6 +75,10 @@ The project implements a smaller-scale network simulation to demonstrate wired a
 - Course: CS2091 - Computer Networks
 - Semester: Spring 2026
 - Project Type: Collaborative Academic Project
+
+## Project Scope and Limitations
+
+This is a collaborative academic simulation, not a production network deployment. The smaller-scale topology represents the requirements of a hypothetical company with approximately 60 employees.
 
 ## Contributors
 
